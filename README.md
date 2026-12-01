@@ -1,11 +1,11 @@
 # Phidias Propfirm Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Phidias Propfirm discount code is PFD — 90% OFF, which can be applied on the checkout page anytime. The newest is "Up to 90% Off Every Account (code PFD)".
+As of December 2026, the verified Phidias Propfirm discount code is PFD — 90% OFF, which can be applied on the checkout page anytime. The newest is "Up to 90% Off Every Account Today (code PFD)".
 
 - Code: PFD
 - Discount: 90% off (what the code takes off the firm's newest deal; it applies to every Phidias Propfirm deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-25
+- Last deal published: 2026-11-30
 - Trustpilot: [3/5 (340 reviews)](https://www.trustpilot.com/review/www.phidiaspropfirm.com)
 - GitHub repository: [Phidias Propfirm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/phidias-propfirm-deals)
 - Activate: [Activate Phidias Propfirm Discount Code](https://propfirmdiscount.com/go/phidiaspropfirm)
@@ -13,15 +13,15 @@ As of November 2026, the verified Phidias Propfirm discount code is PFD — 90% 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Phidias Propfirm API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Phidias Propfirm deal: Up to 90% Off Every Account (code PFD)
+## Latest Phidias Propfirm deal: Up to 90% Off Every Account Today (code PFD)
 
-- Published: 2026-11-25
-- Offer ends: 2026-11-27 17:00 (ended)
+- Published: 2026-11-30
+- Offer ends: 2026-11-30 17:00 (ended)
 - Offer: 90% off
-- Event: Black Friday
-- Scope: Every Account, 25K To 150K
+- Event: Cyber Monday
+- Scope: Every Account (25K Express To Live, 50K Fundamental And 50K Premium Priced)
 - Code: PFD
-- Deal page: [Phidias Propfirm Deal Page](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/)
+- Deal page: [Phidias Propfirm Deal Page](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/)
 
 ## Phidias Propfirm Discount Code & Deals History FAQ
 
@@ -35,18 +35,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Phidias Propfirm deal?**
 
-**Up to 90% Off Every Account (code PFD)** — published 2026-11-25. Offer ends: 2026-11-27 17:00 (ended). The offer is 90% off.
+**Up to 90% Off Every Account Today (code PFD)** — published 2026-11-30. Offer ends: 2026-11-30 17:00 (ended). The offer is 90% off.
 
 ---
 
 ## Phidias Propfirm Deals History
 
-Total deals tracked: **42**
+Total deals tracked: **43**
 
-### 2026 (36 deals)
+### 2026 (37 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-30 | Phidias Propfirm: Up to 90% Off Every Account Today (code PFD) | 90% off | 2026-11-30 17:00 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/) |
 | 2026-11-25 | Phidias Propfirm: Up to 90% Off Every Account (code PFD) | 90% off | 2026-11-27 17:00 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/) |
 | 2026-11-11 | Phidias Propfirm: 85% Off Every 150K Account (code PFD) | 85% off | 2026-11-24 (ended) | Veterans Day | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-85-off-150k-veterans-day/) |
 | 2026-11-02 | Phidias Propfirm: Up to 80% off every account, ending November 10 (code PFD) | 80% off | 2026-11-10 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-every-account/) |
