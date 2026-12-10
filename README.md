@@ -16,7 +16,7 @@ As of December 2026, the verified Phidias Propfirm discount code is PFD — 80% 
 ## Latest Phidias Propfirm deal: Up to 80% Off One-Time Payment Accounts (code PFD)
 
 - Published: 2026-12-01
-- Offer ends: 2026-12-10 17:00
+- Offer ends: 2026-12-10 17:00 (ended)
 - Offer: 80% off
 - Scope: One-Time Payment Accounts, Fundamental & Premium Evaluations, Express To Live Evaluations
 - Code: PFD
@@ -34,7 +34,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Phidias Propfirm deal?**
 
-**Up to 80% Off One-Time Payment Accounts (code PFD)** — published 2026-12-01. Offer ends: 2026-12-10 17:00. The offer is 80% off.
+**Up to 80% Off One-Time Payment Accounts (code PFD)** — published 2026-12-01. Offer ends: 2026-12-10 17:00 (ended). The offer is 80% off.
 
 ---
 
@@ -46,7 +46,7 @@ Total deals tracked: **44**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-01 | Phidias Propfirm: Up to 80% Off One-Time Payment Accounts (code PFD) | 80% off | 2026-12-10 17:00 | — | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/) |
+| 2026-12-01 | Phidias Propfirm: Up to 80% Off One-Time Payment Accounts (code PFD) | 80% off | 2026-12-10 17:00 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/) |
 | 2026-11-30 | Phidias Propfirm: Up to 90% Off Every Account Today (code PFD) | 90% off | 2026-11-30 17:00 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/) |
 | 2026-11-25 | Phidias Propfirm: Up to 90% Off Every Account (code PFD) | 90% off | 2026-11-27 17:00 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/) |
 | 2026-11-11 | Phidias Propfirm: 85% Off Every 150K Account (code PFD) | 85% off | 2026-11-24 (ended) | Veterans Day | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-85-off-150k-veterans-day/) |
