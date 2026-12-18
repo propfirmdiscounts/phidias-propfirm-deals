@@ -2,6 +2,10 @@
 
 As of December 2026, the verified Phidias Propfirm discount code is PFD — 80% OFF, which can be applied on the checkout page anytime. The newest is "Snowball Pricing, Pay Once (code PFD)".
 
+> Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with company information, trader reviews and regular challenge fees by account type and size. Express to Live, Fundamental and Premium evaluations each carry their own profit target, drawdown, holding and payout terms, and the Advent Edition challenge sits in the same table, helping futures traders compare entry fee against the rules governing each route. Current deals and discount codes are listed on the separate Phidias Propfirm deals page.
+>
+> — Phidias Propfirm, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/www.phidiaspropfirm.com)
+
 - Code: PFD
 - Discount: 80% off (what the code takes off the firm's newest deal; it applies to every Phidias Propfirm deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
