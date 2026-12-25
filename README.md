@@ -1,6 +1,6 @@
 # Phidias Propfirm Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Phidias Propfirm discount code is PFD — 80% OFF, which can be applied on the checkout page anytime. The newest is "Snowball Pricing, Pay Once (code PFD)".
+As of December 2026, the verified Phidias Propfirm discount code is PFD — 80% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Up to 80% Off, 25K Express to Live $69 (code PFD)".
 
 > Gibraltar-based Phidias Propfirm is a futures-only firm, profiled here with company information, trader reviews and regular challenge fees by account type and size. Express to Live, Fundamental and Premium evaluations each carry their own profit target, drawdown, holding and payout terms, and the Advent Edition challenge sits in the same table, helping futures traders compare entry fee against the rules governing each route. Current deals and discount codes are listed on the separate Phidias Propfirm deals page.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified Phidias Propfirm discount code is PFD — 80% 
 - Code: PFD
 - Discount: 80% off (what the code takes off the firm's newest deal; it applies to every Phidias Propfirm deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-11
+- Last deal published: 2026-12-24
 - Trustpilot: [2.9/5 (348 reviews)](https://www.trustpilot.com/review/www.phidiaspropfirm.com)
 - GitHub repository: [Phidias Propfirm Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/phidias-propfirm-deals)
 - Activate: [Activate Phidias Propfirm Discount Code](https://propfirmdiscount.com/go/phidiaspropfirm)
@@ -17,15 +17,15 @@ As of December 2026, the verified Phidias Propfirm discount code is PFD — 80% 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Phidias Propfirm API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Phidias Propfirm deal: Snowball Pricing, Pay Once (code PFD)
+## Latest Phidias Propfirm deal: Christmas Up to 80% Off, 25K Express to Live $69 (code PFD)
 
-- Published: 2026-12-11
-- Offer ends: 2026-12-23 17:00 (ended)
+- Published: 2026-12-24
+- Offer ends: 2026-12-31
 - Offer: 80% off
 - Event: Christmas
-- Scope: One-Time Payment Accounts And Evaluations
+- Scope: Christmas Promotion, 25K Express To Live
 - Code: PFD
-- Deal page: [Phidias Propfirm Deal Page](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/)
+- Deal page: [Phidias Propfirm Deal Page](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/)
 
 ## Phidias Propfirm Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Phidias Propfirm deal?**
 
-**Snowball Pricing, Pay Once (code PFD)** — published 2026-12-11. Offer ends: 2026-12-23 17:00 (ended). The offer is 80% off.
+**Christmas Up to 80% Off, 25K Express to Live $69 (code PFD)** — published 2026-12-24. Offer ends: 2026-12-31. The offer is 80% off.
 
 ---
 
 ## Phidias Propfirm Deals History
 
-Total deals tracked: **45**
+Total deals tracked: **46**
 
-### 2026 (39 deals)
+### 2026 (40 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-24 | Phidias Propfirm: Christmas Up to 80% Off, 25K Express to Live $69 (code PFD) | 80% off | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/) |
 | 2026-12-11 | Phidias Propfirm: Snowball Pricing, Pay Once (code PFD) | 80% off | 2026-12-23 17:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-snowball-up-to-80-off-one-time-payment/) |
 | 2026-12-01 | Phidias Propfirm: Up to 80% Off One-Time Payment Accounts (code PFD) | 80% off | 2026-12-10 17:00 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-up-to-80-off-one-time-payment/) |
 | 2026-11-30 | Phidias Propfirm: Up to 90% Off Every Account Today (code PFD) | 90% off | 2026-11-30 17:00 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-cyber-monday-up-to-90-off-every-account/) |

@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 14199,
+    "title": "Christmas Up to 80% Off, 25K Express to Live $69 (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "80%",
+    "scope": [
+      "Christmas Promotion, 25K Express To Live"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-31",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-christmas-up-to-80-off-25k-69/",
+    "prop_firm": "Phidias Propfirm",
+    "prop_firm_slug": "phidias-propfirm",
+    "standing_code": "PFD",
+    "standing_discount": "80%",
+    "activation_link": "https://propfirmdiscount.com/go/phidiaspropfirm",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/phidias-propfirm/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13805,
     "title": "Snowball Pricing, Pay Once (code PFD)",
     "offer_type": "coupon",
